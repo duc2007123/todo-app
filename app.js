@@ -1,4 +1,6 @@
-nutThem.addEventListener('click', function() {
+document.getElementById('addBtn').onclick = function() {
+    let oNhap = document.getElementById('taskInput');
+    let danhSach = document.getElementById('taskList');
     let noiDung = oNhap.value;
 
     if (noiDung.trim() !== '') {
@@ -15,4 +17,4 @@ nutThem.addEventListener('click', function() {
         danhSach.appendChild(theLiMoi);
         oNhap.value = '';
     }
-});
+};
